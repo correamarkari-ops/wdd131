@@ -1,0 +1,54 @@
+
+@media (min-width: 50em){
+	main { 
+    max-width: 1050px;
+    margin: 0 auto;
+    }
+	
+	h1 {
+		font-size: 2.8rem;
+		margin-left: 0;
+		text-align: left;
+	}
+
+	h2 {
+		font-size: 2rem;
+		text-align: center;
+	}
+
+	/*********************************************************************/
+	header {
+    
+	display: grid;
+	grid-template-columns:  1fr 1fr;
+	background-color:  #36015a;    
+	}
+
+	/**********************************************************************/
+
+
+
+	#menu {
+		display: none; /* hide hamburger button */
+	}
+
+	.navigation {
+		flex-direction: row;
+        
+	}
+
+	.navigation a {
+		font-size: 1.8rem;
+		display: block;
+		flex: 1 1 100%;
+	}
+
+	.fotos {
+		/*margin: 1rem auto;
+		align-items: center;*/
+		display: grid;
+        grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+        gap: 10px; /* Espacio entre fotos */
+        padding: 15px;
+	}
+}

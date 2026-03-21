@@ -1,0 +1,107 @@
+
+
+h1 {
+	text-align: left;
+	font-family: times, serif;
+	font-size: 2.8rem;
+	/*margin-left: 1rem;*/
+    color: #fff;
+}
+
+h2 {
+	font-size: 2rem;
+	color:black
+	text-align: center;
+	margin: 1rem;
+   
+}
+
+
+header {
+    
+	display: grid;
+	/*grid-template-columns:   1000px 1fr;*/
+	background-color:  #36015a;    
+}
+
+/*nav {
+	max-width: 700px;
+	margin: 1rem auto;
+}*/
+
+/* small view navigation */
+#menu {
+	font-size: 2rem;
+	border:rgb(0  0  0 / 0.1)
+	background: none;
+	color: #000;
+	position: absolute;
+	top: 1rem;
+	right: 1rem;
+}
+
+
+#menu::before {
+	content: "☰";
+}
+
+#menu.open::before {
+	content: "❌";
+}
+
+.navigation {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-around;
+	list-style: none;
+	font-size: 2rem;
+	color: #fff;
+	
+}
+
+p {
+    color: aliceblue; 
+     font-size: 1.5em;  
+}
+
+.navigation a {
+	display: none;
+	padding: 1rem;
+	text-align: center;
+	text-decoration: none;
+	color: #fff;
+    
+}
+.navigation a:hover {
+	background-color: #bbb;
+	color: #333;
+	
+}
+
+/* when the button is clicked - the open class is toggled (added/removed) */
+.open a {
+	display: block;
+}
+
+
+.fotos{
+	/*margin: 0.5rem;
+	border: 1px solid rgb(0  0  0 / 0.1);
+	/*background-color: #bed;
+	align-items: center;*/
+	grid-template-columns: 1fr; /* Cambia a 1 sola columna */
+	
+}
+
+.fotos img {
+  width: 100%;
+  height: 200px; /* Altura fija para uniformidad */
+  object-fit: cover; /* Recorta la imagen para llenar el espacio */
+  border-radius: 8px; /* Opcional: bordes redondeados */
+}
+ 
+footer {
+    	
+	background-color:  #36015a;
+    text-align: center;
+}
